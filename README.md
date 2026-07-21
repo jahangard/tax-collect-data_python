@@ -1,8 +1,9 @@
-# tax collect data python (wrapper)
+### tax collect data python (wrapper)
 واسط برای ارسال صورتحساب به سامانه مودیان مالیاتی با استفاده از پایتون
 
 # for send invoice and get result:
 
+```
 client = MoadianClient(
     dll_path="./libs",
     memory_id="A111KE",
@@ -41,3 +42,4 @@ for r in result:
     print(r.Uid)
     print(r.ReferenceNumber)
     print(r.Status)
+```
